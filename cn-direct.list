@@ -46,7 +46,6 @@ DOMAIN,cdn.angruo.com
 DOMAIN,download.jetbrains.com
 DOMAIN,file-igamecj.akamaized.net
 DOMAIN,images-cn.ssl-images-amazon.com
-DOMAIN,officecdn-microsoft-com.akamaized.net
 DOMAIN,speedtest.macpaw.com
 DOMAIN-SUFFIX,126.net
 DOMAIN-SUFFIX,127.net
@@ -222,14 +221,12 @@ DOMAIN-SUFFIX,meitustat.com
 DOMAIN-SUFFIX,meixincdn.com
 DOMAIN-SUFFIX,mgtv.com
 DOMAIN-SUFFIX,mi-img.com
-DOMAIN-SUFFIX,microsoft.com
 DOMAIN-SUFFIX,miui.com
 DOMAIN-SUFFIX,miwifi.com
 DOMAIN-SUFFIX,mobike.com
 DOMAIN-SUFFIX,moke.com
 DOMAIN-SUFFIX,morethan.tv
 DOMAIN-SUFFIX,mpg.de
-DOMAIN-SUFFIX,msecnd.net
 DOMAIN-SUFFIX,mubu.com
 DOMAIN-SUFFIX,mxhichina.com
 DOMAIN-SUFFIX,myanonamouse.net
@@ -247,14 +244,12 @@ DOMAIN-SUFFIX,netspeedtestmaster.com
 DOMAIN-SUFFIX,nim-lang-cn.org
 DOMAIN-SUFFIX,nvidia.com
 DOMAIN-SUFFIX,oecd-ilibrary.org
-DOMAIN-SUFFIX,office365.com
 DOMAIN-SUFFIX,open.cd
 DOMAIN-SUFFIX,oracle.com
 DOMAIN-SUFFIX,osapublishing.org
 DOMAIN-SUFFIX,oup.com
 DOMAIN-SUFFIX,ourbits.club
 DOMAIN-SUFFIX,ourdvs.com
-DOMAIN-SUFFIX,outlook.com
 DOMAIN-SUFFIX,ovid.com
 DOMAIN-SUFFIX,oxfordartonline.com
 DOMAIN-SUFFIX,oxfordbibliographies.com
@@ -270,8 +265,6 @@ DOMAIN-SUFFIX,qhimg.com
 DOMAIN-SUFFIX,qhres.com
 DOMAIN-SUFFIX,qidian.com
 DOMAIN-SUFFIX,wechat.com
-DOMAIN-SUFFIX,dns.pub
-DOMAIN-SUFFIX,doh.pub
 DOMAIN-SUFFIX,qyer.com
 DOMAIN-SUFFIX,qyerstatic.com
 DOMAIN-SUFFIX,raychase.net
@@ -279,7 +272,6 @@ DOMAIN-SUFFIX,redacted.ch
 DOMAIN-SUFFIX,ronghub.com
 DOMAIN-SUFFIX,rsc.org
 DOMAIN-SUFFIX,ruguoapp.com
-DOMAIN-SUFFIX,s-microsoft.com
 DOMAIN-SUFFIX,s-reader.com
 DOMAIN-SUFFIX,sagepub.com
 DOMAIN-SUFFIX,sankuai.com
@@ -335,7 +327,6 @@ DOMAIN-SUFFIX,un.org
 DOMAIN-SUFFIX,uni-bielefeld.de
 DOMAIN-SUFFIX,uning.com
 DOMAIN-SUFFIX,v-56.com
-DOMAIN-SUFFIX,visualstudio.com
 DOMAIN-SUFFIX,vmware.com
 DOMAIN-SUFFIX,wangsu.com
 DOMAIN-SUFFIX,weather.com
@@ -347,8 +338,6 @@ DOMAIN-SUFFIX,weidian.com
 DOMAIN-SUFFIX,westlaw.com
 DOMAIN-SUFFIX,whatismyip.com
 DOMAIN-SUFFIX,wiley.com
-DOMAIN-SUFFIX,windows.com
-DOMAIN-SUFFIX,windowsupdate.com
 DOMAIN-SUFFIX,worldbank.org
 DOMAIN-SUFFIX,worldscientific.com
 DOMAIN-SUFFIX,xiachufang.com
