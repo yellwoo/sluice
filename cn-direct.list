@@ -1,4 +1,38 @@
+# Qwen
+DOMAIN-SUFFIX,qianwen.com
+DOMAIN-SUFFIX,tongyi.com
+DOMAIN-SUFFIX,qwen.ai
+
+# Deepseek
+DOMAIN-SUFFIX,deepseek.com
+
+# Baidu/iqiyi
 DOMAIN-SUFFIX,baidu.com
+DOMAIN-SUFFIX,baidubcr.com
+DOMAIN-SUFFIX,bdstatic.com
+DOMAIN-SUFFIX,yunjiasu-cdn.net
+
+# Alibaba
+DOMAIN-SUFFIX,taobao.com
+DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,aliapp.org
+DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,alibabausercontent.com
+DOMAIN-SUFFIX,ucweb.com
+DOMAIN-SUFFIX,elemecdn.com
+DOMAIN-SUFFIX,ele.me
+DOMAIN-SUFFIX,puata.info
+DOMAIN-SUFFIX,umeng.com
+DOMAIN-SUFFIX,umengcloud.com
+
+# Didi
+DOMAIN-SUFFIX,didistatic.com
+DOMAIN-SUFFIX,diditaxi.com.cn
+DOMAIN-SUFFIX,didi.cn
+DOMAIN-SUFFIX,didialift.com
+DOMAIN-SUFFIX,didiglobal.com
+DOMAIN-SUFFIX,udache.com
+
 DOMAIN-SUFFIX,qq.com
 DOMAIN,tongyi.aliyun.com
 DOMAIN-SUFFIX,lkcoffee.com
